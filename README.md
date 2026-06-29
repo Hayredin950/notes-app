@@ -5,7 +5,7 @@ A fully functional Flutter note-taking application that performs **CRUD** (Creat
 ---
 
 ## Assignment Requirements Coverage
-
+ 
 | Requirement | Assignment 1 (dio + Bloc) | Assignment 2 (http + Provider) | This Project |
 |---|---|---|---|
 | CRUD Operations | ✅ | ✅ | ✅ Full Create / Read / Update / Delete |
