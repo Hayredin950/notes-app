@@ -2,7 +2,7 @@
 
 A fully functional Flutter note-taking application that performs **CRUD** (Create, Read, Update, Delete) operations against the [JSONPlaceholder](https://jsonplaceholder.typicode.com) public REST API (`/posts` endpoint as notes storage).
 
----
+---  
 
 ## Assignment Requirements Coverage
 
